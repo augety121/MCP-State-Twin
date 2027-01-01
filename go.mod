@@ -5,7 +5,7 @@ go 1.26
 require (
 	cel.dev/cel-go v0.32.0
 	github.com/Microsoft/go-winio v0.6.2
-	github.com/modelcontextprotocol/go-sdk v1.8.0
+	github.com/modelcontextprotocol/go-sdk v1.9.1
 	github.com/santhosh-tekuri/jsonschema/v6 v6.0.3
 	golang.org/x/sys v0.47.0
 	google.golang.org/protobuf v1.36.12
